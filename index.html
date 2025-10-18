@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Пригласительное на свадьбу Ислам & Сабина</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #e5e7eb, #f5f0e6, #e5e7eb);
+  color: #6b5b44;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header {
+  text-align: center;
+  margin-top: 40px;
+}
+
+h1 {
+  font-weight: 600;
+  font-size: 2.5em;
+  margin-bottom: 8px;
+  color: #b68c40;
+  text-shadow: 0 0 8px #b68c40;
+}
+
+h2 {
+  font-weight: 300;
+  color: #8b7d67;
+  margin-bottom: 40px;
+}
+
+.timer {
+  text-align: center;
+  font-weight: 600;
+  font-size: 2.2em;
+  background: #f0e9d2;
+  color: #b68c40;
+  padding: 10px 0;
+  border-radius: 20px;
+  box-shadow: 0 0 15px 4px #b68c40;
+  margin-bottom: 30px;
+  animation: glowPulse 2.5s infinite;
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 8px 3px #b68c40;
+  }
+  50% {
+    box-shadow: 0 0 25px 10px #e2c777;
+  }
+}
+
+.roses {
+  height: 80px;
+  width: 100%;
+  background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60');
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.8);
+  margin-bottom: 40px;
+  border-radius: 15px;
+  opacity: 0;
+  animation: fadeIn 2s forwards 1s;
+}
+
+.fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+.music-control {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.music-control button {
+  background-color: #b68c40;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 8px #b68c40;
+  transition: background-color 0.3s ease;
+}
+
+.music-control button:hover {
+  background-color: #d2b94a;
+}
+
+.info {
+  text-align: center;
+  font-weight: 300;
+  color: #6b5b44;
+  margin-bottom: 30px;
+  font-size: 1.1em;
+}
+
+.calendar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.calendar input[type="date"] {
+  border: 2px solid #b68c40;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-weight: 600;
+  background-color: #f5f0e6;
+  color: #6b5b44;
+}
+
+.map {
+  margin-top: 20px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(182, 140, 64, 0.6);
+}
+
+footer {
+  text-align: center;
+  font-weight: 300;
+  font-size: 1em;
+  color: #8b7d67;
+  padding: 10px 10px 30px;
+}
+
+img.bw-photo {
+  width: 100%;
+  height: auto;
+  filter: grayscale(100%) contrast(120%);
+  border-radius: 15px;
+  margin-bottom: 30px;
+  animation: fadeIn 2s forwards 2s;
+}
+
+@keyframes fadeIn {
+  0% {opacity: 0;}
+  100% {opacity: 1;}
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <h1>[translate:Ислам & Сабина]</h1>
+    <h2>[translate:Два сердца, одна судьба]</h2>
+  </header>
+  <div class="roses"></div>
+  <img class="bw-photo" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60" alt="wedding" />
+  <div class="timer" id="timer">--:--:--:--</div>
+  <div class="music-control">
+    <button id="musicToggle">Включить музыку</button>
+  </div>
+
+  <div class="info">
+    <p>📍 [translate:Махачкала, зал торжеств «Аль Фирай»]</p>
+    <p>📅 01.01.2026</p>
+  </div>
+
+  <div class="calendar">
+    <input type="date" value="2026-01-01" disabled />
+  </div>
+
+  <div class="map">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2390.234423635401!2d47.50703131606409!3d42.98049727915392!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4044363acea2bbad%3A0xdcd5bfbcc4e9f233!2s%D0%B7%D0%B0%D0%BB%20%D1%82%D0%BE%D1%80%D0%B6%D0%B5%D1%81%D1%82%D0%B2%20%C2%AB%D0%90%D0%BB%D1%8C%20%D0%A4%D0%B8%D1%80%D0%B0%D0%B9%C2%BB!5e0!3m2!1sru!2sru!4v1697677781235!5m2!1sru!2sru"
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+
+  <footer>
+    <p>© 2025 [translate:Ислам & Сабина]</p>
+  </footer>
+</div>
+
+<script>
+// Countdown Timer
+const countdownDate = new Date('2026-01-01T00:00:00').getTime();
+const timer = document.getElementById('timer');
+
+function updateTimer() {
+  const now = new Date().getTime();
+  const distance = countdownDate - now;
+
+  if (distance < 0) {
+    timer.innerHTML = '[translate:Свадьба уже состоялась]';
+    clearInterval(timerInterval);
+    return;
+  }
+
+  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+  const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+  timer.innerHTML = `${days}д ${hours}ч ${minutes}м ${seconds}с`;
+}
+
+const timerInterval = setInterval(updateTimer, 1000);
+updateTimer();
+
+// Music control
+const musicToggle = document.getElementById('musicToggle');
+const audio = new Audio('https://cdn.pixabay.com/download/audio/2022/02/17/audio_d2b6a4cfd7.mp3?filename=romantic-piano-instrumental-6313.mp3');
+audio.loop = true;
+
+function toggleMusic() {
+  if (audio.paused) {
+    audio.play();
+    musicToggle.textContent = '[translate:Выключить музыку]';
+  } else {
+    audio.pause();
+    musicToggle.textContent = '[translate:Включить музыку]';
+  }
+}
+musicToggle.addEventListener('click', toggleMusic);
+
+// Auto play music on user interaction
+window.addEventListener('touchstart', () => {
+  if (audio.paused) {
+    audio.play();
+    musicToggle.textContent = '[translate:Выключить музыку]';
+  }
+}, { once: true });
+</script>
+</body>
+</html>
